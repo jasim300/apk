@@ -1,0 +1,6 @@
+{
+  "name": "ওয়েব অ্যাপ",
+  "description": "গুগল অ্যাপস স্ক্রিপ্ট ওয়েব লিংকের জন্য দ্রুত, নিরাপদ ও আধুনিক অ্যান্ড্রয়েড অ্যাপ। অফলাইন রিকভারি, ফাইল আপলোড/ডাউনলোড, ফুল স্ক্রিন মোড ও সহজ নেভিগেশন সুবিধা সহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
